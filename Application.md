@@ -1,6 +1,9 @@
 TodoList APP
 ============
-L'application TodoList est une application permettant de créer une "To-do List".<br>C'est un outil simple et efficace pour gérer les tâches d'un projet.
+
+[[/images/todos.png | alt=TodoList_screenshot | width=550px ]]
+
+L'application TodoList permet de créer une "To-do List".<br>C'est un outil simple et efficace pour gérer les tâches d'un projet.
 
 ### Notions à connaître
 
