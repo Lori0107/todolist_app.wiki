@@ -15,8 +15,6 @@ L'application se compose des éléments suivants :
 * To-do List : S'affiche sous l'input principal, présente les To-do créées.  
 * Navbar : Présente sous la To-do List. Elle affiche le nombre de To-do à réaliser et un filtre d'affichage des To-do (Toutes les To-do, To-do à réaliser ou To-do réalisées).
 
-[[https://github.com/Lori0107/todolist_app/wiki_img/todos.png|alt=todolist_app]]
-
 #### Fonctionnalités
 
 L'application propose diverses fonctionnalités :
